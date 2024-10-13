@@ -1,0 +1,1 @@
+Spatial time-series and process-oriented geographical regionalization.
